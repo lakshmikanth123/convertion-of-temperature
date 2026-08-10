@@ -1,2 +1,4 @@
 # convertion-of-temperature
-temperature in celcius scalecan be converted into faranheit scale
+a=int(input("enter temperature in celcius scale:")
+b=(1.8*a)+32
+print("temperature in faranheit scale:",b)
